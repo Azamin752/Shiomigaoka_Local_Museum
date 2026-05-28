@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>館内資料閲覧｜潮見丘郷土資料館</title>
+<meta name="description" content="朝凪県潮見丘市の郷土資料館です。">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt=""><span>潮見丘郷土資料館<small>Shiomigaoka Local Museum</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="global-nav">メニュー</button>
+    <nav id="global-nav" class="global-nav" aria-label="主要メニュー"><ul><li><a href="index.html">トップ</a></li><li><a href="about.html">資料館について</a></li><li><a href="exhibits.html">展示・講座</a></li><li><a href="news.html">お知らせ</a></li><li><a href="staff.html">職員紹介</a></li><li><a href="access.html">アクセス</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<div class="breadcrumb"><a href="index.html">トップ</a> / 館内資料閲覧</div>
+<section class="page-title"><h1>館内資料閲覧</h1><p>展示補助資料・公開許可済みの複製記録を閲覧できます。</p></section>
+
+<section class="archive-box">
+  <h2>閲覧キー入力</h2>
+  <p>館内掲示を確認し、資料閲覧キーを入力してください。</p>
+  <form data-archive-form class="archive-lock">
+    <label for="key">閲覧キー</label>
+    <input id="key" name="key" inputmode="numeric" autocomplete="off" placeholder="4桁">
+    <button class="primary" type="submit">閲覧する</button>
+    <div class="archive-message" data-message aria-live="polite"></div>
+  </form>
+</section>
+
+<section id="archive-records" class="hidden-until" aria-hidden="true">
+  <article class="record-card">
+    <h2>旧校舎保全記録：抜粋</h2>
+    <div class="record-meta"><span class="stamp">複製</span><span class="stamp">資料番号 SH-SCH-2009-04</span><span class="stamp">公開範囲：館内</span></div>
+    <div class="transcript">2009年3月18日　閉校式準備。
+放送室の親時計、16:40で停止。電池交換後も針戻る。
+北側倉庫棟、雨漏り確認。棚の奥より児童用名札三枚。
+「四年一組」表記のもの、台帳に該当なし。
+
+2009年3月19日　校内放送リハーサル。
+下校チャイムの直後、録音機に声が混入。
+内容不明瞭。「まだいる」「ならべて」等に聞こえる。
+
+2009年3月20日　閉校式。
+式後、校舎確認。三階保存庫施錠。
+北側通路の表示板に「04」の紙片。担当者不明。</div>
+  </article>
+
+  <article class="record-card">
+    <h2>寄贈資料メモ：児童名札</h2>
+    <div class="record-meta"><span class="stamp">複製</span><span class="stamp">資料番号 SH-OBJ-2011-1640</span></div>
+    <p>旧校舎北側倉庫棟の清掃時に発見。氏名欄は判読困難。裏面に同じ数字が鉛筆で書かれている。</p>
+    <div class="transcript">一枚目：4-1　<span class="redact">■■■■</span>　裏面「04」
+二枚目：4-1　<span class="redact">■■■■</span>　裏面「04」
+三枚目：4-1　<span class="redact">■■■■</span>　裏面「04」
+四枚目：受入時から所在不明</div>
+    <p class="side-note">注：閉校時、潮見丘第二小学校に四年一組は存在しない。児童数減少により、当該年度の四年生は複式学級である。</p>
+  </article>
+
+  <article class="record-card">
+    <h2>音声資料の整理状況</h2>
+    <p>旧放送室のカセットテープは劣化が進んでいるため、音声化作業を中断しています。ノイズ除去前の文字起こしは参考記録としてのみ扱います。</p>
+    <button class="button secondary" type="button" data-log-toggle>参考記録を表示</button>
+    <div id="late-log" class="hidden-until record-card" style="box-shadow:none;margin-top:14px">
+      <div class="transcript">[16:39:51] チャイム前ノイズ
+[16:40:00] 下校チャイム
+[16:40:12] （複数の足音）
+[16:40:18] 「帰る人は、名札を箱へ」
+[16:40:26] 「残る人は、四番へ」
+[16:40:40] （放送室ドア開閉音）
+[16:40:44] 「もう一回」</div>
+      <p class="side-note"><a href="archive.html?after=bell">閉館後点検メモ</a></p>
+    </div>
+  </article>
+
+  <article data-after-bell class="record-card hidden-until">
+    <h2>閉館後点検メモ</h2>
+    <div class="record-meta"><span class="stamp">表示制限解除</span><span class="stamp">SH-MEMO-04</span></div>
+    <div class="transcript">点検者各位：
+16:40以降、北側通路で児童の声に似た音が聞こえた場合、返事をしないこと。
+名札箱を見つけた場合、数を数えないこと。
+倉庫04の扉が開いている場合、閉めずに受付へ戻ること。
+
+※ 館内図にない部屋を見たという来館者には、展示準備室と説明する。</div>
+  </article>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>潮見丘郷土資料館</strong>
+      <p class="small-print">〒049-1137　朝凪県潮見丘市入江町2-4-6<br>開館時間 9:00–17:00（入館は16:30まで）／月曜休館</p>
+      <p class="site-credit">&copy; <span data-year></span> Shiomigaoka Local Museum. All rights reserved.</p>
+    </div>
+    <div>
+      <div class="footer-links">
+        <a href="about.html">館の概要</a><a href="news.html">お知らせ</a><a href="access.html">アクセス</a><a href="contact.html">お問い合わせ</a><a class="quiet-link" href="archive.html">館内資料閲覧</a>
+      </div>
+      <p class="small-print">本サイトの掲載情報は、予告なく修正される場合があります。館内掲示と異なる場合は、受付職員にお尋ねください。</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
